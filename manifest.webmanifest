@@ -1,0 +1,19 @@
+{
+  "name": "NOVELO",
+  "short_name": "NOVELO",
+  "id": "./",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F5EEDC",
+  "theme_color": "#1F3A5F",
+  "description": "Baca, tulis, dan kelola koleksi novel offline di Chrome.",
+  "icons": [
+    {
+      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjQwMCI+CiAgPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIHJ4PSI4MCIgZmlsbD0iI0Y1RUVEQyIvPgogIDxnIGZpbGw9IiMxRjNBNUYiPgogICAgPHBhdGggZD0iTTkwIDExMCBRMTQwIDk2IDE5NSAxMTggTDE5NSAzMDAgUTE0MCAyODIgOTAgMjk2IFoiLz4KICAgIDxwYXRoIGQ9Ik0zMTAgMTEwIFEyNjAgOTYgMjA1IDExOCBMMjA1IDMwMCBRMjYwIDI4MiAzMTAgMjk2IFoiLz4KICA8L2c+CiAgPGxpbmUgeDE9IjIwMCIgeTE9IjExOCIgeDI9IjIwMCIgeTI9IjMwMCIgc3Ryb2tlPSIjRjVFRURDIiBzdHJva2Utd2lkdGg9IjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik0zMzUgNjAgQTIyIDIyIDAgMSAwIDMzNSAxMDQgQTE2IDE2IDAgMSAxIDMzNSA2MCBaIiBmaWxsPSIjQzg3NjNBIi8+Cjwvc3ZnPg==",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
